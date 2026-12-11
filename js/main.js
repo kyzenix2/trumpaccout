@@ -5,7 +5,7 @@
 const TOKEN_NAME = 'Trump Accounts';
 const TICKER = '$TA';
 const CHAIN = 'Ethereum Mainnet';          // chain ID 1, Uniswap V3
-const CONTRACT_ADDRESS = '';              // <- paste the Ethereum CA here (0x...)
+const CONTRACT_ADDRESS = '0xb693196446db5f5a95b9a1887e8a4c51a17ea86d';              // <- paste the Ethereum CA here (0x...)
 const X_URL = 'https://x.com/trumpAccounteth';                         // e.g. 'https://x.com/yourhandle'  (empty = button hidden)
 const TELEGRAM_URL = '';                  // e.g. 'https://t.me/yourgroup'    (empty = button hidden)
 
